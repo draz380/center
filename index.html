@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مركز التعليم والتدريب</title>
+
+    <!-- Bootstrap RTL -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Cairo", sans-serif;
+        background: #f6f7fb;
+      }
+
+      /* Navbar */
+      .navbar {
+        background: #fff;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .navbar-brand {
+        font-weight: 700;
+        color: #4f46e5 !important;
+      }
+
+      /* Hero */
+      .hero {
+        min-height: 90vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.603)),
+          url("a22.png");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-weight: 700;
+      }
+
+      .hero .btn {
+        background: #fff;
+        color: #4f46e5;
+        border-radius: 30px;
+        padding: 12px 35px;
+        font-weight: 600;
+      }
+
+      /* Scroll Animation */
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Pulse Button */
+      .btn-animate {
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.6);
+        }
+        70% {
+          box-shadow: 0 0 0 20px rgba(255, 255, 255, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+        }
+      }
+
+      /* Cards */
+      .feature-card,
+      .category-card,
+      .course-card {
+        background: #fff;
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: all 0.4s ease;
+        text-align: center;
+      }
+
+      .feature-card:hover,
+      .course-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .category-card:hover {
+        background: #4f46e5;
+        color: #fff;
+        transform: scale(1.07);
+      }
+
+      .feature-card i,
+      .category-card i {
+        font-size: 2.5rem;
+        color: #4f46e5;
+        margin-bottom: 15px;
+      }
+
+      .category-card:hover i {
+        color: #fff;
+      }
+
+      /* Section Title */
+      .section-title {
+        font-weight: 700;
+        margin-bottom: 40px;
+      }
+
+      /* CTA */
+      .cta {
+        background: linear-gradient(135deg, #7c3aed, #4f46e5);
+        color: #fff;
+        padding: 80px 20px;
+        border-radius: 30px;
+        text-align: center;
+      }
+
+      footer {
+        background: #111827;
+        color: #9ca3af;
+        padding: 20px;
+        text-align: center;
+        margin-top: 60px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">مركز التعليم</a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="courses.html">الدورات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Register_course.html">التحاق بدورة</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">تواصل معنا</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn btn-primary text-black" href="register.html">تسجيل</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container reveal">
+        <h1 class="display-4 mb-3">مستقبلك يبدأ من هنا</h1>
+        <p class="lead mb-4">دورات عملية يقودها خبراء لتطوير مهاراتك</p>
+        <a href="#" class="btn btn-lg btn-animate">استكشف الدورات</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="container my-5">
+      <h2 class="section-title text-center reveal">لماذا نحن؟</h2>
+      <div class="row g-4">
+        <div class="col-md-3 reveal">
+          <div class="feature-card">
+            <i class="bi bi-person-check"></i>
+            <h5>مدربون خبراء</h5>
+            <p>خبرة حقيقية في سوق العمل</p>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="feature-card">
+            <i class="bi bi-laptop"></i>
+            <h5>تعليم عملي</h5>
+            <p>مشاريع وتطبيق مباشر</p>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="feature-card">
+            <i class="bi bi-award"></i>
+            <h5>شهادات</h5>
+            <p>شهادات معتمدة</p>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="feature-card">
+            <i class="bi bi-clock"></i>
+            <h5>مرونة</h5>
+            <p>تعلم حسب وقتك</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="container my-5">
+      <h2 class="section-title text-center reveal">المجالات</h2>
+      <div class="row g-4">
+        <div class="col-md-3 reveal">
+          <div class="category-card">
+            <i class="bi bi-code-slash"></i>
+            <h5>البرمجة</h5>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="category-card">
+            <i class="bi bi-shield-lock"></i>
+            <h5>الأمن السيبراني</h5>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="category-card">
+            <i class="bi bi-translate"></i>
+            <h5>اللغات</h5>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="category-card">
+            <i class="bi bi-translate"></i>
+            <h5>تصميم و مونتاج</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="container my-5">
+      <h2 class="section-title text-center reveal">دورات مميزة</h2>
+      <div class="row g-4">
+        <div class="col-md-3 reveal">
+          <div class="course-card">
+            <h5>Web Development</h5>
+            <p>المدرب: أحمد محمد</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">التفاصيل</a>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="course-card">
+            <h5>PHP & MySQL</h5>
+            <p>المدرب: محمد علي</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">التفاصيل</a>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="course-card">
+            <h5>UI / UX</h5>
+            <p>المدربة: سارة خالد</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">التفاصيل</a>
+          </div>
+        </div>
+        <div class="col-md-3 reveal">
+          <div class="course-card">
+            <h5>English Course</h5>
+            <p>John Smith</p>
+            <a href="#" class="btn btn-outline-primary btn-sm">التفاصيل</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container my-5 reveal">
+      <div class="cta">
+        <h2 class="mb-3">جاهز تبدأ؟</h2>
+        <p class="mb-4">سجّل الآن وابدأ تطوير مستقبلك</p>
+        <a href="#" class="btn btn-light btn-lg">إنشاء حساب</a>
+      </div>
+    </section>
+
+    <footer>© 2025 مركز التعليم والتدريب</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      const reveals = document.querySelectorAll(".reveal");
+
+      function revealOnScroll() {
+        const windowHeight = window.innerHeight;
+        reveals.forEach((el) => {
+          const top = el.getBoundingClientRect().top;
+          if (top < windowHeight - 100) {
+            el.classList.add("active");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealOnScroll);
+      revealOnScroll();
+    </script>
+  </body>
+</html>
